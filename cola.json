@@ -309,6 +309,137 @@
         "bloqueos": 0,
         "avisos": 0
       }
+    },
+    {
+      "id": "lote-20261113-1835",
+      "rango": "2026-11-16 a 2026-11-20",
+      "creado_el": "2026-11-13T18:35:20",
+      "aprobado": false,
+      "aprobado_por": null,
+      "aprobado_el": null,
+      "piezas": [
+        {
+          "id": "2026-11-16-carrusel",
+          "fecha": "2026-11-16",
+          "formato": "carrusel",
+          "fecha_hora_local": "2026-11-16T09:00:00",
+          "assets": [
+            "publicar/2026-11-16/01.jpg",
+            "publicar/2026-11-16/02.jpg",
+            "publicar/2026-11-16/03.jpg",
+            "publicar/2026-11-16/04.jpg",
+            "publicar/2026-11-16/05.jpg"
+          ],
+          "caption": "Esta semana, tres números. El 55% de las pymes argentinas ya elige a la IA como la tecnología más importante para crecer (Barómetro de Pymes de Chubb). Pero solo el 8,5% de las pequeñas la aplicó de verdad al negocio, según la Universidad de San Andrés.\n\nEn calidad: de 600.000 pymes relevadas, apenas 10.000 pasaron por un organismo certificador, contó IRAM esta semana.\n\nInterés sobra; falta tiempo para decidir por dónde empezar.\n\n¿Cuál te preocupa más? Contanos en los comentarios.\n\n#PyMEArgentina #inteligenciaartificial #gestiondecalidad #mejoracontinua #IngenieríaConPropósito",
+          "estado": "pendiente",
+          "media_id": null,
+          "permalink": null,
+          "publicado_el": null,
+          "intentos": 0,
+          "ultimo_error": null
+        },
+        {
+          "id": "2026-11-17-reel",
+          "fecha": "2026-11-17",
+          "formato": "reel",
+          "fecha_hora_local": "2026-11-17T09:00:00",
+          "assets": [
+            "2026-11-17/v2_motor/AKYRA_Reel_CasoMejoraContinua.mp4"
+          ],
+          "caption": "Una pyme metalúrgica de Mar del Plata (Peralta Ramos) llevó el lead time de Tapicería de 15 días a 4, subió 500% la productividad en Pintura y 300% en Chapistería. No fue una máquina nueva: fue medir y ordenar el flujo.\n\nEs un caso real del ALL LEAN TOUR 2026 (Mar del Plata, 10-11/11) — no un promedio del sector, es lo que logró una empresa que decidió medir antes de actuar.\n\nEscribinos y vemos qué medir en tu planta.\n\n#leanmanufacturing #mejoracontinua #productividad #PyMEArgentina #IngenieríaConPropósito",
+          "estado": "pendiente",
+          "media_id": null,
+          "permalink": null,
+          "publicado_el": null,
+          "intentos": 0,
+          "ultimo_error": null
+        },
+        {
+          "id": "2026-11-18-carrusel",
+          "fecha": "2026-11-18",
+          "formato": "carrusel",
+          "fecha_hora_local": "2026-11-18T09:00:00",
+          "assets": [
+            "publicar/2026-11-18/01.jpg",
+            "publicar/2026-11-18/02.jpg",
+            "publicar/2026-11-18/03.jpg",
+            "publicar/2026-11-18/04.jpg",
+            "publicar/2026-11-18/05.jpg",
+            "publicar/2026-11-18/06.jpg"
+          ],
+          "caption": "El 21,9% de los argentinos en edad de trabajar ya usa IA generativa. Pero entre las pequeñas empresas, solo el 8,5% la aplicó al negocio, según la Universidad de San Andrés.\n\nLa brecha no es de interés: el estudio dice que el recurso más escaso es el tiempo de quien decide por dónde empezar.\n\nUn primer paso chico: un agente que responda el WhatsApp fuera de horario, con tus precios y horarios.\n\nEscribinos y vemos por dónde arrancar.\n\n#inteligenciaartificial #IAparaemprendedores #emprendedorargentino #productividad #AKYRA",
+          "estado": "pendiente",
+          "media_id": null,
+          "permalink": null,
+          "publicado_el": null,
+          "intentos": 0,
+          "ultimo_error": null
+        },
+        {
+          "id": "2026-11-19-carrusel",
+          "fecha": "2026-11-19",
+          "formato": "carrusel",
+          "fecha_hora_local": "2026-11-19T09:00:00",
+          "assets": [
+            "publicar/2026-11-19/01.jpg",
+            "publicar/2026-11-19/02.jpg",
+            "publicar/2026-11-19/03.jpg",
+            "publicar/2026-11-19/04.jpg",
+            "publicar/2026-11-19/05.jpg",
+            "publicar/2026-11-19/06.jpg"
+          ],
+          "caption": "El rendimiento promedio de ciruela en Mendoza es de 7.000 kilos por hectárea. Las fincas con riego por goteo, mallas antigranizo y mejor genética ya superan los 24.000, según el Clúster Ciruela Industria de Mendoza.\n\nLa fruta no cambia: el clima de Mendoza ya la hace de las más dulces. Lo que cambia es la tecnificación de cada finca.\n\nEsta temporada suma otro factor: El Niño complica el secado al sol.\n\nEscribinos y vemos qué le falta a tu proceso.\n\n#agroindustria #ciruela #SanRafael #IngenieríaConPropósito #Mendoza",
+          "estado": "pendiente",
+          "media_id": null,
+          "permalink": null,
+          "publicado_el": null,
+          "intentos": 0,
+          "ultimo_error": null
+        },
+        {
+          "id": "2026-11-20-carrusel",
+          "fecha": "2026-11-20",
+          "formato": "carrusel",
+          "fecha_hora_local": "2026-11-20T09:00:00",
+          "assets": [
+            "publicar/2026-11-20/01.jpg",
+            "publicar/2026-11-20/02.jpg",
+            "publicar/2026-11-20/03.jpg",
+            "publicar/2026-11-20/04.jpg",
+            "publicar/2026-11-20/05.jpg",
+            "publicar/2026-11-20/06.jpg"
+          ],
+          "caption": "Si un cliente te escribe un domingo a la noche y nadie contesta hasta el lunes, quizás le compra al que sí contestó. Un agente de IA responde con tus precios y horarios a cualquier hora — no es código, son las respuestas que ya das todos los días, cargadas una sola vez.\n\nUn caso real: Reyes del Colchón subió 40% sus ventas con un agente así, según MDL.\n\n¿Cuántos mensajes se te acumulan? Contanos en los comentarios.\n\n#IAparaemprendedores #inteligenciaartificial #emprendedorargentino #WhatsAppBusiness #AKYRA",
+          "estado": "pendiente",
+          "media_id": null,
+          "permalink": null,
+          "publicado_el": null,
+          "intentos": 0,
+          "ultimo_error": null
+        },
+        {
+          "id": "2026-11-20-historia",
+          "fecha": "2026-11-20",
+          "formato": "historia",
+          "fecha_hora_local": "2026-11-20T12:00:00",
+          "assets": [
+            "publicar/2026-11-20/historia.jpg"
+          ],
+          "caption": null,
+          "estado": "pendiente",
+          "media_id": null,
+          "permalink": null,
+          "publicado_el": null,
+          "intentos": 0,
+          "ultimo_error": null
+        }
+      ],
+      "verificacion": {
+        "estado": "ok",
+        "verificado_el": "2026-11-13T18:35:28",
+        "bloqueos": 0,
+        "avisos": 0
+      }
     }
   ]
 }
